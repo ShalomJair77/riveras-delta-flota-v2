@@ -1,10 +1,10 @@
-const CACHE_NAME = 'riveras-delta-shell-v1';
+const CACHE_NAME = 'riveras-delta-shell-v2';
 const SHELL_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icons/icon-192.png',
-  './icons/icon-512.png'
+  './icon-192.png',
+  './icon-512.png'
 ];
 
 self.addEventListener('install', event => {
